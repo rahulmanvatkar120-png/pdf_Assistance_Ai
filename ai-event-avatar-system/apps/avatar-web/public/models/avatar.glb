@@ -1,0 +1,43 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "Ready Player Me"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [0]
+    }
+  ],
+  "nodes": [
+    {
+      "mesh": 0,
+      "name": "Avatar"
+    }
+  ],
+  "meshes": [
+    {
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2,
+            "JOINTS_0": 3,
+            "WEIGHTS_0": 4
+          },
+          "targets": [
+            {
+              "POSITION": 5
+            }
+          ],
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [{}],
+  "accessors": [],
+  "bufferViews": [],
+  "buffers": []
+}

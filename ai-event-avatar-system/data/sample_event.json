@@ -1,0 +1,15 @@
+{
+  "events": [
+    {
+      "name": "Tech Conference 2024",
+      "description": "Annual technology conference featuring latest innovations",
+      "venue": "Convention Center Hall A",
+      "date": "2024-11-15 to 2024-11-17",
+      "schedule": "Day 1: Registration 9AM-5PM, Keynote 6PM-7PM\nDay 2: Sessions 10AM-4PM, Networking 5PM-7PM\nDay 3: Workshops 10AM-3PM",
+      "speaker_list": "Dr. Jane Smith - AI Research\nJohn Doe - Tech Innovations\nSarah Johnson - Future Trends",
+      "product_info": "Product A: Quantum Computer - $10,000\nProduct B: Neural Interface - $5,000",
+      "exhibit_info": "Exhibit 1: Robot Demonstrations\nExhibit 2: VR Experience Zone\nExhibit 3: AI Art Gallery",
+      "experience_zones": "Zone A: Hands-on Tech\nZone B: Demo Area\nZone C: Innovation Lab"
+    }
+  ]
+}
